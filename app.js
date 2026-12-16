@@ -12,7 +12,7 @@ for (const libro of libros) {
 }
 
 function contarLibros() {
-  mensaje.textContent = `Hay ${libros.length} libros en la lista.`;
+  mensaje.textContent = `Tienes ${libros.length} libros por leer.`;
 }
 
 document.getElementById("boton-contar").addEventListener("click", contarLibros);
