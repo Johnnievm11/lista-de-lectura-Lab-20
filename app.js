@@ -1,5 +1,5 @@
 // Los libros de la lista (inventados)
-const libros = ["El faro de papel", "Cuentos del patio", "La ruta del tren"];
+const libros = ["El faro de papel", "Cuentos del patio", "La ruta del tren", "Mapa de lluvia"];
 
 const lista = document.getElementById("lista");
 const mensaje = document.getElementById("mensaje");
